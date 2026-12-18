@@ -1,50 +1,52 @@
 [
     {
         "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/animeav1.png",
-        "fileHash": "sha256-b2f4792982f1916d3afe4b3ae40103ef8c961f8281a0bb9938db07988e4e4ea5",
+        "fileHash": "sha256-e280f0f2c157af0e3f31e16463011be0504457482ab6ba8ed17b083d1fc8f04d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 25368,
+        "fileSize": 27478,
         "status": 1,
-        "language": "es",
+        "language": "mx",
         "authors": [
-            "Phisher98"
+            "Ranita"
         ],
         "tvTypes": [
             "Movie",
             "Anime",
             "AnimeMovie"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "Animeav1Provider",
         "description": "Espa\u00f1ola (Spanish) Anime Extension",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/Animeav1Provider.cs3",
         "name": "Animeav1Provider"
     },
     {
-        "fileHash": "sha256-649a449ab1eda24322374fb64c6b6cb53df6adcfcade65f8f2bf6d9176ef2bdb",
+        "iconUrl": "https://anime-latino.com/wp-content/uploads/2026/11/anime-latino-icono-192x192.png",
+        "fileHash": "sha256-4375a5c49ba0625cfdd252750a0ff6520299ed0f232f04a4ed4ad835983f35c8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 24539,
+        "fileSize": 45616,
         "status": 1,
-        "language": "es",
+        "language": "mx",
         "authors": [
             "Ranita"
         ],
         "tvTypes": [
             "Anime",
-            "OVA"
+            "AnimeMovie",
+            "TvSeries"
         ],
-        "version": 5,
-        "internalName": "AnimeflvnetProvider",
-        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/AnimeflvnetProvider.cs3",
-        "name": "AnimeflvnetProvider"
+        "version": 1,
+        "internalName": "AnimeLatinoComProvider",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/AnimeLatinoComProvider.cs3",
+        "name": "AnimeLatinoComProvider"
     },
     {
-        "fileHash": "sha256-2bdebe0cbf6039f1bf183a714aa842094c59e21ff274d6b729ea8c413824d7a0",
+        "fileHash": "sha256-46da5432919a7ad6b355c6d96b17a50a5a80b6452f92cc1fbdd3c5f0b08b4dee",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 45994,
+        "fileSize": 35659,
         "status": 1,
         "language": "en",
         "authors": [
@@ -62,10 +64,10 @@
         "name": "AnimeonsenProvider"
     },
     {
-        "fileHash": "sha256-4aa063ddd4925cc94ef992096e52c1839899a5409a022a675ed3416fc011aa63",
+        "fileHash": "sha256-29741f0d79197c838737b134685c22a5fca1abb813be97aedebe4bf928d18e76",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 35972,
+        "fileSize": 36183,
         "status": 1,
         "language": "en",
         "authors": [
@@ -81,10 +83,10 @@
         "name": "AnimeparadiseProvider"
     },
     {
-        "fileHash": "sha256-776d631722d002599c15e80064464085db913baeef2fe6bc84b2fcfd635c2832",
+        "fileHash": "sha256-e0daa373e7c1efab2e3aabd2380ebeffd2ce87192ef961ee64eeb00a6b1d275a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 22169,
+        "fileSize": 40561,
         "status": 1,
         "language": "en",
         "authors": [
@@ -93,7 +95,7 @@
         "tvTypes": [
             "Anime"
         ],
-        "version": 2,
+        "version": 14,
         "internalName": "AnizoneProvider",
         "description": "Anizone.to Anime subtitulado y con multiples doblajes",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/AnizoneProvider.cs3",
@@ -101,14 +103,14 @@
     },
     {
         "iconUrl": "https://asialiveaction.com/favicon.ico",
-        "fileHash": "sha256-29f1eb34753386e33df2848521f9fe075e8981f383680f19ad7893f5f359a014",
+        "fileHash": "sha256-8c58a7537a2b72b367ca9f959392c1f73eac043cf225270371507d81943eec19",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 23786,
+        "fileSize": 31731,
         "status": 1,
-        "language": "es",
+        "language": "mx",
         "authors": [
-            "Stormunblessed"
+            "Ranita"
         ],
         "tvTypes": [
             "AsianDrama"
@@ -119,59 +121,98 @@
         "name": "AsialiveactionProvider"
     },
     {
-        "fileHash": "sha256-7ff40c2c867c243da3c7b7795ff3c137a22ab386a4f4e2d4bd7ee38dd0a3d182",
+        "iconUrl": "https://atalayas21.com/favicon.ico",
+        "fileHash": "sha256-0e0baaafea0f6d3a1de1bfcfb296e4ab70923e0fa1f70092fbc13a5b9114773d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 48526,
+        "fileSize": 32230,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "Ranita"
+        ],
+        "tvTypes": [
+            "AsianDrama"
+        ],
+        "version": 1,
+        "internalName": "Atalayas21Provider",
+        "description": "Series b\u00edblicas cristianas gratuitas",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/Atalayas21Provider.cs3",
+        "name": "Atalayas21Provider"
+    },
+    {
+        "fileHash": "sha256-9dbc7844a6d85d6675f74214d2bbaef7f053dc23837e99efc32806189547107a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 18819,
         "status": 1,
         "language": "en",
         "authors": [
             "Ranita"
         ],
         "tvTypes": [
-            "Movie",
-            "TvSeries"
+            "Live"
         ],
-        "version": 2,
-        "internalName": "CinemacityProvider",
-        "description": "(Multi-Lang/Audio)",
-        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/CinemacityProvider.cs3",
-        "name": "CinemacityProvider"
+        "version": 1,
+        "internalName": "ClowniptvProvider",
+        "description": "Clown IPTV \u00e2\u20ac\u201d canales en vivo del mundo (M3U p\u00c3\u00bablico)",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/ClowniptvProvider.cs3",
+        "name": "ClowniptvProvider"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=mundodonghua.com&sz=%size%",
-        "fileHash": "sha256-7e3a73e767c4cf906b4f4f074a7f5e1d49753f935ccc49035f34848b9df7b85b",
+        "iconUrl": "https://danimados.cc/favicon.ico",
+        "fileHash": "sha256-f05e53a2340bbdfa3a72bac103460418ceb28321a4f73e3cda2173b15cec90f4",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 22355,
+        "fileSize": 126374,
         "status": 1,
-        "language": "es",
+        "language": "mx",
         "authors": [
-            "Stormunblessed"
+            "Ranita"
         ],
         "tvTypes": [
-            "Anime",
-            "OVA",
-            "AnimeMovie"
+            "Cartoon"
         ],
-        "version": 3,
-        "internalName": "DonghualifeProvider",
-        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/DonghualifeProvider.cs3",
-        "name": "DonghualifeProvider"
+        "version": 16,
+        "internalName": "DanimadosProvider",
+        "description": "Series animadas y caricaturas en Espa\u00f1ol Latino",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/DanimadosProvider.cs3",
+        "name": "DanimadosProvider"
+    },
+    {
+        "iconUrl": "https://images.icon-icons.com/935/PNG/512/television-outline_icon-icons.com_73141.png",
+        "fileHash": "sha256-aec1b20ef66e0f9268de0cd2391beeb3f977159456b37d5b4446dc8b1c48d55b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 46300,
+        "status": 1,
+        "language": "mx",
+        "authors": [
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 9,
+        "internalName": "DoggitvProvider",
+        "description": "TV en vivo por pa\u00eds (playlists IPTV publicas de iptv-org). Inspirado en Serbero Play TV.",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/DoggitvProvider.cs3",
+        "name": "DoggitvProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=doramasflix.co&sz=%size%",
-        "fileHash": "sha256-53acb5e71653fac6cc41b6a85384d6dc2d0d022e3357987330fd3d1835080de9",
+        "fileHash": "sha256-132b272844f1bbc400720502869db575d07b3fc01e4ffd956503c7b197ec404d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 42338,
+        "fileSize": 96239,
         "status": 1,
         "language": "es",
         "authors": [
-            "Stormunblessed"
+            "Ranita"
         ],
         "tvTypes": [
-            "AsianDrama"
+            "AsianDrama",
+            "Movie"
         ],
         "version": 5,
         "internalName": "DoramasflixProvider",
@@ -180,29 +221,51 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=doramasyt.com&sz=%size%",
-        "fileHash": "sha256-f08685e496ddee2a3359125aaf275a447c1c33f574fef9e8acefdc1c05c23987",
+        "fileHash": "sha256-d56759449252695b1a29c2309febf29dd3757d936837d73228c7908e020824a8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 21974,
+        "fileSize": 53279,
         "status": 1,
         "language": "mx",
         "authors": [
-            "Stormunblessed"
+            "Ranita"
         ],
         "tvTypes": [
             "AsianDrama"
         ],
-        "version": 6,
+        "version": 3,
         "internalName": "DoramasytProvider",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/DoramasytProvider.cs3",
         "name": "DoramasytProvider"
     },
     {
-        "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
-        "fileHash": "sha256-fe0853b9b0912fd6af4cd966cc8f78178ac5cd6aee527980c8f3378e9066c6a6",
+        "fileHash": "sha256-6a348a621911c5c5023e96d0bf91748207d46c951788245b68eae90a9b8b5ae5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 7307,
+        "fileSize": 46634,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Cartoon",
+            "Anime"
+        ],
+        "version": 7,
+        "internalName": "ElChavo8TVProvider",
+        "description": "El Chavo del 8 y Chespirito - Episodios completos",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/ElChavo8TVProvider.cs3",
+        "name": "ElChavo8TVProvider"
+    },
+    {
+        "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korduene_Logo.png",
+        "fileHash": "sha256-6b920e6d3d168c6d0cd6360f091a1b30dd95241c5c7d51bedafac407760ab276",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 7303,
         "status": 1,
         "language": "en",
         "authors": [
@@ -219,16 +282,34 @@
         "name": "ExampleProvider"
     },
     {
-        "fileHash": "sha256-f895e794f67a8698d64e1ab97648184b567f5a961de7c5e287284b1f834d53b6",
+        "iconUrl": "https://globoview.cam/favicon.svg",
+        "fileHash": "sha256-1f293af1e058a9b64990a76f75e5a5cd62a2504f0ba52b63a7f17948945ab9b5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 53913,
+        "fileSize": 26216,
         "status": 1,
         "language": "es",
         "authors": [
-            "Ranita",
-            "Yeji",
-            "Mina"
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 1,
+        "internalName": "GloboViewProvider",
+        "description": "10.793+ canales de TV en vivo de 150+ pa\u00edses",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/GloboViewProvider.cs3",
+        "name": "GloboViewProvider"
+    },
+    {
+        "fileHash": "sha256-716e82439b053796f91e900af8834e9ce9abbe63d4e4ad7ab6e2ea870ac0f790",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 64621,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "Ranita"
         ],
         "tvTypes": [
             "Movie",
@@ -244,14 +325,14 @@
     },
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ww1.henaojara.net/&size=128",
-        "fileHash": "sha256-1fcb093598ccfcd170eb1558ce6300e1e22d4720d492505609ba630a048217ac",
+        "fileHash": "sha256-359e0ae6fcef6f463bf14366eab228e69c8e7028a112dd27ac7fb16a8e7c8008",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 17176,
+        "fileSize": 17174,
         "status": 1,
         "language": "mx",
         "authors": [
-            "ByAyzen"
+            "Ranita"
         ],
         "tvTypes": [
             "Anime",
@@ -265,14 +346,14 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=jkanime.net&sz=%size%",
-        "fileHash": "sha256-85266b7fd5e84a5e1facdfbe001fcaddda4a61f8dafa8406de62d97ee3bcac2d",
+        "fileHash": "sha256-1d2368975d1c35d4476cb8b577d4322b40a26498a249931a60474f741b002a38",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 37059,
+        "fileSize": 38903,
         "status": 1,
         "language": "mx",
         "authors": [
-            "Stormunblessed"
+            "Ranita"
         ],
         "tvTypes": [
             "Anime",
@@ -284,16 +365,14 @@
         "name": "JkanimeProvider"
     },
     {
-        "fileHash": "sha256-61f26bd73b46a8b4b58f796825de8c3f97a670f59378b325bc694494ea478a05",
+        "fileHash": "sha256-54dba8f9041baf65224d93b30c435c4fdcf65e8369e358675abf14bd74e0543f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 34374,
+        "fileSize": 35067,
         "status": 1,
         "language": "es",
         "authors": [
-            "Ranita",
-            "Yeji",
-            "Mina"
+            "Ranita"
         ],
         "tvTypes": [
             "Movie",
@@ -301,29 +380,49 @@
             "Cartoon",
             "Anime"
         ],
-        "version": 21,
+        "version": 2,
         "internalName": "KatanimeProvider",
         "description": "Contenido en Latino",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/KatanimeProvider.cs3",
         "name": "KatanimeProvider"
     },
     {
-        "fileHash": "sha256-fd6253b31a2373e4fa8b9f0995096a77afabd560ed085cfdbe2cb6a2a254d043",
+        "iconUrl": "https://kimeraweb.com/icon.svg",
+        "fileHash": "sha256-f7a7445b8f272797bf9a4e9abbcae999cdf083ffd819b078451ba798c76a851f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 15958,
+        "fileSize": 74802,
         "status": 1,
         "language": "es",
         "authors": [
-            "Ranita",
-            "Yeji",
-            "Mina"
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "KimerawebProvider",
+        "description": "Kimera \u00e2\u20ac\u201d cat\u00c3\u00a1logo de series, animes, dramas y pel\u00c3\u00adculas",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/KimerawebProvider.cs3",
+        "name": "KimerawebProvider"
+    },
+    {
+        "fileHash": "sha256-7f396e0f75d57950c6ebea5bd85643f691650ca8522461f40263dfd10a515e4e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 32258,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "Ranita"
         ],
         "tvTypes": [
             "TvSeries",
             "Cartoon"
         ],
-        "version": 21,
+        "version": 29,
         "internalName": "LacartoonsProvider",
         "description": "Contenido en Latino",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/LacartoonsProvider.cs3",
@@ -331,35 +430,33 @@
     },
     {
         "iconUrl": "https://cinehdplus.org/wp-content/uploads/2021/11/favicon.png",
-        "fileHash": "sha256-06a097024681354ced6fdebc0c50fe1bd6b6f8617027d5d5ae4ba8001b2f1c7a",
+        "fileHash": "sha256-1a4bc3426946f0855b8d064bc711c07a37bac0cd044ed829ddc2b9b2a6f08661",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 39652,
+        "fileSize": 51625,
         "status": 1,
         "language": "mx",
         "authors": [
-            "redblacker8"
+            "Ranita"
         ],
         "tvTypes": [
             "TvSeries",
             "Movie"
         ],
-        "version": 2,
+        "version": 7,
         "internalName": "LamovieProvider",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/LamovieProvider.cs3",
         "name": "LamovieProvider"
     },
     {
-        "fileHash": "sha256-6cbea54dec631704a61ebeae091ae9c3bccc333641bab10859d5b98fbad31ac6",
+        "fileHash": "sha256-de14fbdcf6362728a7d143d26f1188becf60024f8f6b9826d5a8a7ad87597c94",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 16986,
+        "fileSize": 16929,
         "status": 1,
         "language": "es",
         "authors": [
-            "Ranita",
-            "Yeji",
-            "Mina"
+            "Ranita"
         ],
         "tvTypes": [
             "Anime",
@@ -371,16 +468,14 @@
         "name": "LatanimeProvider"
     },
     {
-        "fileHash": "sha256-90a9429d878efc1742472a2246dd194655b67c7104c9c405c28a85b0ca631044",
+        "fileHash": "sha256-a56d463fcabfdfad3f42521ba5b4f668417d5332fcf5e74d5234dbd1c78b5a13",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 55599,
+        "fileSize": 132563,
         "status": 1,
         "language": "es",
         "authors": [
-            "Ranita",
-            "Yeji",
-            "Mina"
+            "Ranita"
         ],
         "tvTypes": [
             "Movie",
@@ -388,44 +483,62 @@
             "Cartoon",
             "Anime"
         ],
-        "version": 21,
+        "version": 8,
         "internalName": "MhdflixProvider",
         "description": "Contenido en Latino",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/MhdflixProvider.cs3",
         "name": "MhdflixProvider"
     },
     {
-        "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/animeav1.png",
-        "fileHash": "sha256-269db75b0c777dc4b206b3abacc4f80ac7995730f1ecd6903d121d11e641c74e",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=monoschinos2.com&sz=%size%",
+        "fileHash": "sha256-7dd18355d73edd3b3365d1cf170d0f932f13132ca81207d6938a6b92a25268b3",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 19355,
-        "status": 1,
-        "language": "es",
+        "fileSize": 80144,
+        "status": 0,
+        "language": "mx",
         "authors": [
-            "Phisher98"
+            "Ranita"
         ],
         "tvTypes": [
-            "Movie",
             "Anime",
-            "AnimeMovie"
+            "OVA"
         ],
-        "version": 1,
+        "version": 7,
         "internalName": "MonoschinosProvider",
-        "description": "Espa\u00f1ola (Spanish) Anime Extension",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/MonoschinosProvider.cs3",
         "name": "MonoschinosProvider"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=mundodonghua.com&sz=%size%",
-        "fileHash": "sha256-704b3586433e166d8bbda9e2eef2f05f450de403c7c1a06ecce774047243b028",
+        "fileHash": "sha256-561a869e90e5496233a33a8b42d45615cbb6a545230e8f85c9cb01b9b1114efc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 24309,
+        "fileSize": 70947,
         "status": 1,
         "language": "es",
         "authors": [
-            "Stormunblessed"
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 2,
+        "internalName": "MoviePlusProvider",
+        "description": "Movie! Plus\u201d cat\u00e1logo de pel\u00edculas, series, animes y m\u00e1s",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/MoviePlusProvider.cs3",
+        "name": "MoviePlusProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=mundodonghua.com&sz=%size%",
+        "fileHash": "sha256-4155e7692a211c0442b2d96fe1e68694d585ee1d65db461f739e8521409a05ec",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 22524,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "Ranita"
         ],
         "tvTypes": [
             "Anime",
@@ -438,10 +551,10 @@
         "name": "MundodonghuaProvider"
     },
     {
-        "fileHash": "sha256-f741ea9231b3848ea4a0fda3775b23c8d7607fd9386a4aee30a5dde17a04ec0b",
+        "fileHash": "sha256-35d082bd7d835a570645f2982a72bac3326e23fca51e9caae9ec3be7244ab09b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 84709,
+        "fileSize": 127308,
         "status": 1,
         "authors": [
             "Ranita"
@@ -452,23 +565,87 @@
             "AsianDrama",
             "Anime"
         ],
-        "version": 43,
+        "version": 14,
         "internalName": "NetflixmirrorProvider",
         "description": "Netflix and PrimeVideo Content in Multiple Languages",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/NetflixmirrorProvider.cs3",
         "name": "NetflixmirrorProvider"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=onetouchtv.xyz/&sz=%size%",
-        "jarFileSize": 167684,
-        "fileHash": "sha256-d83e3e780a4ddf522bc2c6d8513f6180f6c0660c1829570bb160b950b17f6365",
+        "fileHash": "sha256-1455abbc2aeb45c446e25bba6c8d08f4b8cbdc3e7c51f09c885d8c7d6c758502",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 37400,
+        "fileSize": 92189,
         "status": 1,
         "language": "en",
         "authors": [
-            "Phisher98"
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "AnimeMovie",
+            "OVA"
+        ],
+        "version": 1,
+        "internalName": "NetNaijaProvider",
+        "description": "NetNaija - Pel\u00edculas, series, anime y bollywood en HD con m\u00faltiples idiomas",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/NetNaijaProvider.cs3",
+        "name": "NetNaijaProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=veranime.ninja&sz=%size%",
+        "fileHash": "sha256-870cd8cce4398dcce5948e37cf714942ac7509ed4960921206f547bea94f038e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 100429,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Anime"
+        ],
+        "version": 2,
+        "internalName": "NinjaProvider",
+        "description": "AnimeNINJA - veranime.ninja (DooPlay)",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/NinjaProvider.cs3",
+        "name": "NinjaProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ok.ru&sz=%size%",
+        "fileHash": "sha256-88d9cd17ff52fa517a68c548f643dffb2af4469fd2e5cf6bd5c77312d3cfafb6",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 45192,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 4,
+        "internalName": "OkruProvider",
+        "description": "Proveedor + extractor OK.ru",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/OkruProvider.cs3",
+        "name": "OkruProvider"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=onetouchtv.xyz/&sz=%size%",
+        "jarFileSize": 169537,
+        "fileHash": "sha256-470cfe7765d033fea784b3a2875554cafb2b6e70f7ac2bf9003121980d88a5ce",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 37537,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Ranita"
         ],
         "tvTypes": [
             "AsianDrama",
@@ -480,91 +657,99 @@
         "description": "Asian Dramas",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/OnetouchtvProvider.cs3",
         "name": "OnetouchtvProvider",
-        "jarHash": "sha256-9a0d5fd0af666470b1e3ce7274d298db37f3c5168b6068bb29b68e3c5bee4871"
+        "jarHash": "sha256-ddf71e3db547b6d48a51618ed3e707e003e58e2ab571b6d7815667ca022dbd73"
     },
     {
-        "fileHash": "sha256-4f9857113cbf55452afafa1c927a9d9492de0627bb1cefc0e21da35bce82d16b",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=pelismaster.com&sz=%size%",
+        "fileHash": "sha256-63c79172499a23ea2671fdea21e743232e94519bbb93a22c5a632376bc60039e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 31907,
+        "fileSize": 38954,
         "status": 1,
-        "language": "es",
+        "language": "mx",
         "authors": [
-            "Ranita",
-            "Yeji",
-            "Mina"
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "PelismasterProvider",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/PelismasterProvider.cs3",
+        "name": "PelismasterProvider"
+    },
+    {
+        "fileHash": "sha256-b444c2f55842078d7f3a6ddd7cc7cffd8cb6d2c70475a2831e450506c0d06be4",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 51777,
+        "status": 1,
+        "language": "mx",
+        "authors": [
+            "Ranita"
         ],
         "tvTypes": [
             "Movie",
             "TvSeries",
-            "Cartoon",
-            "Anime"
+            "Live"
         ],
-        "version": 21,
-        "internalName": "PelisplusProvider",
-        "description": "Contenido en Latino",
-        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/PelisplusProvider.cs3",
-        "name": "PelisplusProvider"
+        "version": 4,
+        "internalName": "PlutotvProvider",
+        "description": "Plugin de PlutoTV",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/PlutotvProvider.cs3",
+        "name": "PlutotvProvider"
     },
     {
-        "fileHash": "sha256-0f44945b508aa2000eb5118e942f4176a83595e9fb8b5b2009192b4a76e2df73",
+        "iconUrl": "https://www.poseidonhd2.co/favicon.ico",
+        "fileHash": "sha256-33f4dc291b69140f5e6cc36dfac37482d3b6efbca0193047a24e26a2f436e1d9",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 46257,
+        "fileSize": 75270,
         "status": 1,
         "language": "es",
         "authors": [
-            "Ranita",
-            "Yeji",
-            "Mina"
+            "Ranita"
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries",
-            "Cartoon",
-            "Anime"
+            "TvSeries"
         ],
-        "version": 21,
-        "internalName": "PlayhubProvider",
-        "description": "Contenido en Latino",
-        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/PlayhubProvider.cs3",
-        "name": "PlayhubProvider"
+        "version": 1,
+        "internalName": "PoseidonHDProvider",
+        "description": "Pel\u00edculas y Series de PoseidonHD2",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/PoseidonHDProvider.cs3",
+        "name": "PoseidonHDProvider"
     },
     {
-        "fileHash": "sha256-5823c2131c33fdd2a1a355865796bca0355ba8e39b85c2fa419ff6323b74c154",
+        "fileHash": "sha256-95660efcadbb20e61af91d24810597e565a38866e80975c06af1572abd9eeb04",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 22854,
+        "fileSize": 39407,
         "status": 1,
-        "language": "es",
+        "language": "mx",
         "authors": [
-            "Ranita",
-            "Yeji",
-            "Mina"
+            "Ranita"
         ],
         "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Cartoon",
-            "Anime"
+            "Anime",
+            "AnimeMovie"
         ],
-        "version": 21,
-        "internalName": "PlushdProvider",
-        "description": "Contenido en Latino",
-        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/PlushdProvider.cs3",
-        "name": "PlushdProvider"
+        "version": 4,
+        "internalName": "ReanimeProvider",
+        "description": "Re:ANIME - Animes con audio dual JA/EN y subt\u00edtulos externos",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/ReanimeProvider.cs3",
+        "name": "ReanimeProvider"
     },
     {
-        "fileHash": "sha256-729d27bc248e94191107aeae2085fecffa27c284de496d73c0b1366f1183c311",
+        "fileHash": "sha256-47d0f8f106f232cfc2a66f6661bfa5d0400514fc661a6ec6b437f9f9d4eaba2d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 38103,
+        "fileSize": 39344,
         "status": 1,
         "language": "es",
         "authors": [
-            "Ranita",
-            "Yeji",
-            "Mina"
+            "Ranita"
         ],
         "tvTypes": [
             "TvSeries",
@@ -577,10 +762,51 @@
         "name": "RetrotveProvider"
     },
     {
-        "fileHash": "sha256-7800e3ce67097d6d3f2464620894665a927fe9b273c3e6e32c4babd5b6417eeb",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=seriesdonghua.com&sz=%size%",
+        "fileHash": "sha256-4709c664ac0e89228a447231b27b0a27459cf46a3d08f752db53dd8246baa88f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 22843,
+        "fileSize": 53064,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Anime"
+        ],
+        "version": 4,
+        "internalName": "SeriesdonghuaProvider",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/SeriesdonghuaProvider.cs3",
+        "name": "SeriesdonghuaProvider"
+    },
+    {
+        "fileHash": "sha256-8c4e7dd0ad81d503c584461c5f7a85d9caba7caf477ff483930119bda4b990fb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 135849,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Cartoon",
+            "Anime"
+        ],
+        "version": 9,
+        "internalName": "SerieskaoProvider",
+        "description": "Adaptaci\u00c3\u00b3n SeriesKao",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/SerieskaoProvider.cs3",
+        "name": "SerieskaoProvider"
+    },
+    {
+        "fileHash": "sha256-35a9c3b0c25f67dc99f242bd872f2d6196c0222a19528f75bf0ccd3611570145",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 22812,
         "status": 1,
         "language": "es",
         "authors": [
@@ -596,16 +822,14 @@
         "name": "SeriesmetroProvider"
     },
     {
-        "fileHash": "sha256-2580fb1f51394e0ae9b68f0e7893ccdcbebe64b2c139e270a46bdcfb20ca4ad6",
+        "fileHash": "sha256-bc0d217dff0b3bbbcc7e7bdae7e69a5ee458826db455542c4a785c22d2be4e75",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 35780,
+        "fileSize": 145991,
         "status": 1,
         "language": "es",
         "authors": [
-            "Ranita",
-            "Yeji",
-            "Mina"
+            "Ranita"
         ],
         "tvTypes": [
             "Movie",
@@ -613,44 +837,79 @@
             "Cartoon",
             "Anime"
         ],
-        "version": 21,
+        "version": 24,
         "internalName": "SoloLatinoProvider",
         "description": "Contenido en Latino",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/SoloLatinoProvider.cs3",
         "name": "SoloLatinoProvider"
     },
     {
-        "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/animeav1.png",
-        "fileHash": "sha256-c5742ad95067f3df4e6353cef8c27024a65929940cb217f5566b696ab2b30ec1",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=strymix.com&sz=128",
+        "fileHash": "sha256-30766eb5518f0153ea441ffd487a8d159c3bd4abad5ddea844d96d61112defd2",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 23884,
+        "fileSize": 18019,
         "status": 1,
         "language": "es",
         "authors": [
-            "Phisher98"
+            "Ranita"
         ],
         "tvTypes": [
-            "Movie",
-            "Anime",
-            "AnimeMovie"
+            "Live"
         ],
         "version": 1,
-        "internalName": "SudatchiProvider",
-        "description": "Espa\u00f1ola (Spanish) Anime Extension",
-        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/SudatchiProvider.cs3",
-        "name": "SudatchiProvider"
+        "internalName": "StrymixtvProvider",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/StrymixtvProvider.cs3",
+        "name": "StrymixtvProvider"
+    },
+    {
+        "fileHash": "sha256-f4665ff1f6f3673cd4603620d7897e11e13981eb4f28ca98154d2f04065d87ff",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 125929,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 19,
+        "internalName": "SyncPlugin",
+        "description": "Sincroniza favoritos, progreso, historial, repos y ajustes entre tus dispositivos (via GitHub, sin servidor)",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/SyncPlugin.cs3",
+        "name": "SyncPlugin"
+    },
+    {
+        "iconUrl": "https://teleonline.org/wp-content/uploads/2025/12/teleonline-logo-base.png",
+        "fileHash": "sha256-c67c605400a48d84807d52d7bb485f4c6f1ad33a011898ed5a8fd44de1ed84fb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 62845,
+        "status": 1,
+        "language": "mx",
+        "authors": [
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 3,
+        "internalName": "TeleonlineProvider",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/TeleonlineProvider.cs3",
+        "name": "TeleonlineProvider"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tioanime.com&sz=%size%",
-        "fileHash": "sha256-1fd67fbdf564c3ed45e2db3c17d228d7acfc564576048ab20329d61a7cdbd7c1",
+        "fileHash": "sha256-bee746a20ded1b8e3babc71b43fd8f865a88e9e1f506c66731397505110fe2c5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 23664,
+        "fileSize": 24626,
         "status": 1,
         "language": "es",
         "authors": [
-            "Stormunblessed"
+            "Ranita"
         ],
         "tvTypes": [
             "Anime",
@@ -662,96 +921,123 @@
         "name": "TioanimeProvider"
     },
     {
-        "iconUrl": "https://www.cablevisionhd.com/imge/cablevisionhd.png",
-        "fileHash": "sha256-36d38c7911cdad391e11aa3d63d714f6d7d162e118e060428338a6f2322f8f9f",
+        "fileHash": "sha256-69e401eec183049468cce57b6c14a044f29501975e544339b90385fb502ddd23",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 26774,
+        "fileSize": 67155,
+        "status": 1,
+        "language": "es",
+        "authors": [
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Anime"
+        ],
+        "version": 1,
+        "internalName": "TokianimeProvider",
+        "description": "Anime sub espa\u00f1ol y audio latino",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/TokianimeProvider.cs3",
+        "name": "TokianimeProvider"
+    },
+    {
+        "iconUrl": "https://torrentio.strem.fun/images/logo_v1.png",
+        "fileHash": "sha256-d0c4db045634a537d29661a73b186f6de592990accc79d1c4090ab29cefa6101",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 36128,
         "status": 1,
         "language": "mx",
         "authors": [
-            "misajimenezmx"
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "TorrentioProvider",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/TorrentioProvider.cs3",
+        "name": "TorrentioProvider"
+    },
+    {
+        "iconUrl": "https://www.cablevisionhd.com/imge/cablevisionhd.png",
+        "fileHash": "sha256-98a9a2e26e502213de07eab56b3a964d3f99a1b782df2ee949753bc72bb3279a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 47157,
+        "status": 1,
+        "language": "mx",
+        "authors": [
+            "Ranita"
         ],
         "tvTypes": [
             "Live"
         ],
-        "version": 5,
+        "version": 7,
         "internalName": "TvenvivoProvider",
         "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/TvenvivoProvider.cs3",
         "name": "TvenvivoProvider"
     },
     {
-        "iconUrl": "https://www.cablevisionhd.com/imge/cablevisionhd.png",
-        "fileHash": "sha256-307c7652c045b429d07f59fdf9a0609de563fe3bd489b9c54567081472f06971",
+        "iconUrl": "https://www.tvguatemalaenvivo.com/favicon.ico",
+        "fileHash": "sha256-6077629e53d9a30dc01196ead3f1ec4949e8effcc154b51fe855b61c062842d4",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 25107,
+        "fileSize": 16896,
         "status": 1,
-        "language": "mx",
+        "language": "es",
         "authors": [
-            "misajimenezmx"
+            "Ranita"
         ],
         "tvTypes": [
             "Live"
         ],
-        "version": 5,
-        "internalName": "TvporinternetProvider",
-        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/TvporinternetProvider.cs3",
-        "name": "TvporinternetProvider"
+        "version": 2,
+        "internalName": "TvguatemalaProvider",
+        "description": "TV en vivo de Guatemala. Canales en vivo de tvguatemalaenvivo.com.",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/TvguatemalaProvider.cs3",
+        "name": "TvguatemalaProvider"
     },
     {
-        "fileHash": "sha256-e5e233fad85e3500f74bae127fdeb0500c5c08f45131bb815299214f47c2ac85",
+        "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/animeav1.png",
+        "fileHash": "sha256-eddff86faa5fd04a26a225e7df95304d2285422139a8a66bc5de35e0b2481274",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 25079,
+        "fileSize": 92789,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Ranita"
+        ],
+        "tvTypes": [
+            "Movie",
+            "Anime",
+            "AnimeMovie"
+        ],
+        "version": 1,
+        "internalName": "UniquestreamProvider",
+        "description": "Anime Extension",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/UniquestreamProvider.cs3",
+        "name": "UniquestreamProvider"
+    },
+    {
+        "iconUrl": "https://verani.me/favicon.ico",
+        "fileHash": "sha256-ece9c8a6d3db5c30610dcabf517a78690be6e7b6db4a1ad0f4ffa997a7816377",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sad25kag/Ranita",
+        "fileSize": 55012,
         "status": 1,
         "language": "es",
         "authors": [
-            "Ranita",
-            "Yeji",
-            "Mina"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Cartoon",
-            "Anime"
-        ],
-        "version": 21,
-        "internalName": "VerseriesonlineProvider",
-        "description": "Contenido en Latino",
-        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/VerseriesonlineProvider.cs3",
-        "name": "VerseriesonlineProvider"
-    },
-    {
-        "fileHash": "sha256-16de24230255bed00160a77f2c7b068e7de1c4743632389cf60782b3fe26fada",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 38584,
-        "status": 1,
-        "authors": [
             "Ranita"
         ],
         "tvTypes": [
-            "Others"
+            "Anime",
+            "AnimeMovie"
         ],
-        "version": 12,
-        "internalName": "Youtube",
-        "description": "Videos, playlists and channels from YouTube",
-        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/Youtube.cs3",
-        "name": "Youtube"
-    },
-    {
-        "fileHash": "sha256-d71ba832243ef8594059019405fb44884b4741704787063ef59052195401023c",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/sad25kag/Ranita",
-        "fileSize": 146891,
-        "status": 3,
-        "authors": [
-            "Ranita"
-        ],
-        "version": -1,
-        "internalName": "YoutubeProvider",
-        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/YoutubeProvider.cs3",
-        "name": "YoutubeProvider"
+        "version": 15,
+        "internalName": "VeranimeProvider",
+        "url": "https://raw.githubusercontent.com/sad25kag/Ranita/builds/VeranimeProvider.cs3",
+        "name": "VeranimeProvider"
     }
 ]
